@@ -1,0 +1,133 @@
+{
+  "object": "ECXIOSK-REPO-CORE-OE-STACKS",
+  "ts": "2026-12-25T14:29:13Z",
+  "series": "ECXIOSX-ECXIBOT-CORE-OE-ECXIOSK-REPO-WIRE-20261225",
+  "substrate_repo": "https://github.com/energycapitalx0/ecxiosk",
+  "substrate_local": "/opt/data/github-energycapitalx0/ecxiosk",
+  "substrate_role": "kiosk_tools_plane \u2014 Kali-on-Linux tools install substrate for ECXIOSX operator kiosk",
+  "sibling_substrate": "https://github.com/energycapitalx0/ecxiosx",
+  "ecxibot_repo_local": "/opt/data/github-energycapitalx0/ECXIBOT",
+  "prior_planes": [
+    "PRODUCTIZATION-ECXIOSX-ECXIBOT-CORE-OE-WIRE-20261225",
+    "PRODUCTIZATION-ECXIOSX-ECXIBOT-CORE-OE-ECXIOSX-REPO-WIRE-20261225"
+  ],
+  "law": "additive only \u2014 wire into ecxiosk estate-bind + oe/core; do not modify setup.sh/ubuntu.sh/arch.sh/kalitools.txt upstream",
+  "stacks": [
+    {
+      "id": "traefik",
+      "role": "edge_ingress_tls",
+      "tier": "edge",
+      "boot_order": 10,
+      "oe_class": "CORE",
+      "compose_project": "traefik",
+      "workdir": "/docker/traefik",
+      "compose_file": "/docker/traefik/docker-compose.yml",
+      "containers": [
+        "traefik-traefik-1"
+      ],
+      "ecxiosk_surface": "edge",
+      "ecxibot_surface": "runtime_edge"
+    },
+    {
+      "id": "authentik-lqhe",
+      "role": "identity_sso",
+      "tier": "auth",
+      "boot_order": 20,
+      "oe_class": "CORE",
+      "compose_project": "authentik-lqhe",
+      "workdir": "/docker/authentik-lqhe",
+      "compose_file": "/docker/authentik-lqhe/docker-compose.yml",
+      "containers": [
+        "authentik-lqhe-postgresql-1",
+        "authentik-lqhe-redis-1",
+        "authentik-lqhe-authentik-worker-1",
+        "authentik-lqhe-authentik-server-1"
+      ],
+      "ecxiosk_surface": "identity",
+      "ecxibot_surface": "runtime_identity"
+    },
+    {
+      "id": "globexdata-appstack",
+      "role": "content_cms",
+      "tier": "apps",
+      "boot_order": 30,
+      "oe_class": "CORE",
+      "compose_project": "globexdata-appstack",
+      "workdir": "/srv/globexdata-appstack",
+      "compose_file": "/srv/globexdata-appstack/docker-compose.yml",
+      "containers": [
+        "globexdata-appstack-db-1",
+        "globexdata-appstack-wp-1"
+      ],
+      "ecxiosk_surface": "content",
+      "ecxibot_surface": "runtime_content"
+    },
+    {
+      "id": "perplexica-xlet",
+      "role": "research_rag_ui",
+      "tier": "apps",
+      "boot_order": 40,
+      "oe_class": "CORE",
+      "compose_project": "perplexica-xlet",
+      "workdir": "/docker/perplexica-xlet",
+      "compose_file": "/docker/perplexica-xlet/docker-compose.yml",
+      "containers": [
+        "perplexica-xlet-tinyauth-1",
+        "perplexica-xlet-perplexica-1"
+      ],
+      "ecxiosk_surface": "research",
+      "ecxibot_surface": "runtime_research"
+    }
+  ],
+  "boot_order": [
+    "traefik",
+    "authentik-lqhe",
+    "globexdata-appstack",
+    "perplexica-xlet"
+  ],
+  "all_core_up": true,
+  "live_probe": {
+    "host": "bigbro",
+    "lines": [
+      "traefik-traefik-1 Up 11 hours",
+      "perplexica-xlet-perplexica-1 Up 11 hours",
+      "perplexica-xlet-tinyauth-1 Up 11 hours (healthy)",
+      "globexdata-appstack-wp-1 Up 11 hours",
+      "globexdata-appstack-db-1 Up 11 hours",
+      "authentik-lqhe-authentik-server-1 Up 11 hours (healthy)",
+      "authentik-lqhe-authentik-worker-1 Up 11 hours (healthy)",
+      "authentik-lqhe-postgresql-1 Up 11 hours (healthy)",
+      "authentik-lqhe-redis-1 Up 11 hours (healthy)"
+    ],
+    "running": [
+      "authentik-lqhe-authentik-server-1",
+      "authentik-lqhe-authentik-worker-1",
+      "authentik-lqhe-postgresql-1",
+      "authentik-lqhe-redis-1",
+      "globexdata-appstack-db-1",
+      "globexdata-appstack-wp-1",
+      "perplexica-xlet-perplexica-1",
+      "perplexica-xlet-tinyauth-1",
+      "traefik-traefik-1"
+    ]
+  },
+  "ecxiosk_bind": {
+    "paths_untouched": [
+      "setup.sh",
+      "ubuntu.sh",
+      "arch.sh",
+      "kalitools.txt",
+      "README.md"
+    ],
+    "additive_paths": [
+      "estate-bind/",
+      "oe/core/",
+      "oe/compose/",
+      "oe/stages/",
+      "scripts/ecxiosk-core-oe-*.sh",
+      "scripts/ecxiosk-core-oe-verify.py",
+      "tests/test_ecxiosk_core_oe_wire.py"
+    ]
+  },
+  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC"
+}

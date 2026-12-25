@@ -1,0 +1,16 @@
+{
+  "name": "ECXIOSX",
+  "version": "20261225-ecxiosk-repo-core-oe",
+  "substrate_kiosk": "https://github.com/energycapitalx0/ecxiosk",
+  "substrate_os": "https://github.com/energycapitalx0/ecxiosx",
+  "core_oe_required": true,
+  "core_oe_stacks": [
+    "traefik",
+    "authentik-lqhe",
+    "globexdata-appstack",
+    "perplexica-xlet"
+  ],
+  "live_runtime": true,
+  "draft_only": false,
+  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC"
+}

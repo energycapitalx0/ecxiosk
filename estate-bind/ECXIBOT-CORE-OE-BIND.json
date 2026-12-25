@@ -1,0 +1,37 @@
+{
+  "object": "ECXIBOT-ECXIOSK-REPO-CORE-OE-BIND",
+  "ts": "2026-12-25T14:29:13Z",
+  "series": "ECXIOSX-ECXIBOT-CORE-OE-ECXIOSK-REPO-WIRE-20261225",
+  "substrate_repo": "https://github.com/energycapitalx0/ecxiosk",
+  "sibling_substrate": "https://github.com/energycapitalx0/ecxiosx",
+  "dual_name": "ecxibots//cipherbots",
+  "mo": "THIRE-CONTROLLER-360",
+  "runtime_depends": {
+    "traefik": {
+      "class": "CORE_RUNTIME",
+      "role": "edge_ingress_tls"
+    },
+    "authentik-lqhe": {
+      "class": "CORE_IDENTITY",
+      "role": "identity_sso"
+    },
+    "globexdata-appstack": {
+      "class": "CORE_CONTENT",
+      "role": "content_cms"
+    },
+    "perplexica-xlet": {
+      "class": "CORE_RESEARCH",
+      "role": "research_rag_ui"
+    }
+  },
+  "kiosk_tools_plane": {
+    "repo": "https://github.com/energycapitalx0/ecxiosk",
+    "note": "ecxiosk provides operator kiosk tooling substrate (Kali tools on Ubuntu/Debian/Arch); CORE OE remains estate compose on BIGBRO"
+  },
+  "prior_fm": "PRODUCTIZATION-ECXI-ECXIBOT-CIPHERBOT-FORCE-MULTIPLIER-20261225",
+  "prior_core_wires": [
+    "PRODUCTIZATION-ECXIOSX-ECXIBOT-CORE-OE-WIRE-20261225",
+    "PRODUCTIZATION-ECXIOSX-ECXIBOT-CORE-OE-ECXIOSX-REPO-WIRE-20261225"
+  ],
+  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC"
+}
