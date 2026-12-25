@@ -1,0 +1,36 @@
+{
+  "name": "ecxiosk",
+  "url": "https://github.com/energycapitalx0/ecxiosk",
+  "class": "tool_os",
+  "role": "Kali-on-Linux knowledge / COLO notes \u2014 doctrine bind; no compose ownership",
+  "branch": "main",
+  "head": "0f50c9fd967ca542e36de6c8ef03f4fffe6a6950",
+  "remote_head_pre": "0f50c9fd967ca542e36de6c8ef03f4fffe6a6950",
+  "markers_before": {
+    "README.md": {
+      "sha256": "e8e75569faf9c3c22fb4ca720d7e7ff6cb5209e8dc03b0493b7392d83f65c13e",
+      "bytes": 699
+    },
+    "arch.sh": {
+      "sha256": "e5669e9f8ab74afe0c9a6820da9360d9cbde132e3c366742aa02b6d8f078715f",
+      "bytes": 1920
+    },
+    "ubuntu.sh": {
+      "sha256": "c768929952f3bb2c1c4a579deb80e10e9447144cfe9897ca64acfedbc2057e8e",
+      "bytes": 7930
+    },
+    "setup.sh": {
+      "sha256": "533f26880a52cab6d78fb792c2faf747841f0c514d4ac62e756778f8935dbc7f",
+      "bytes": 982
+    },
+    "kalitools.txt": {
+      "sha256": "316caec749a31ac79877889ed62011ec79f46c30bbbd1d2f9521a07e41e13296",
+      "bytes": 1837
+    }
+  },
+  "body_in_plane": false,
+  "doctrine_only": true,
+  "live_dispatch": false,
+  "series": "ECXIOSX-ECXIBOT-CORE-OE-QTRUST-ECXIOSK-THIRE-CO-WIRE-20261225",
+  "stage": "S7m"
+}

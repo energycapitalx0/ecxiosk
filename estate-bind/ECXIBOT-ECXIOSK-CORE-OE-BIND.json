@@ -1,0 +1,28 @@
+{
+  "object": "ECXIBOT-QTRUST-ECXIOSK-THIRE-CO-CORE-OE-BIND",
+  "ts": "2026-12-25T15:46:06Z",
+  "series": "ECXIOSX-ECXIBOT-CORE-OE-QTRUST-ECXIOSK-THIRE-CO-WIRE-20261225",
+  "stage": "S7m",
+  "stacks": [
+    "traefik",
+    "authentik-lqhe",
+    "globexdata-appstack",
+    "perplexica-xlet"
+  ],
+  "live_dispatch": false,
+  "command_execute": false,
+  "substrates": [
+    "https://github.com/energycapitalx0/qtrust",
+    "https://github.com/energycapitalx0/ecxiosk",
+    "https://github.com/energycapitalx0/thire-co-"
+  ],
+  "collectors": [
+    "collect_core_oe",
+    "collect_qtrust_core",
+    "collect_ecxiosk_core",
+    "collect_thire_co_core"
+  ],
+  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC",
+  "this_substrate": "https://github.com/energycapitalx0/ecxiosk",
+  "name": "ecxiosk"
+}
