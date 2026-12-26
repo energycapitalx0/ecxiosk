@@ -1,31 +1,18 @@
 {
-  "object": "ECXI-OE-SECURITY-ADAPTORS-LIVE",
-  "verdict": "ECXI_OE_SECURITY_ADAPTORS_LIVE",
-  "landed_at": "2026-12-26T16:58:57Z",
-  "brand_of_record": "ECXI",
-  "product_agent": "ecxibot",
-  "commerce": "HOLD",
-  "execution_permitted": false,
-  "listener": "127.0.0.1:8130",
-  "listener_status": "LIVE",
-  "watermark": "CEO_CONTRACT_LIVE",
-  "skills": [
-    "ecx-hotwan-advisory",
-    "ecx-hivefury-interlock"
-  ],
-  "oe_api_routes": [
-    "/api/v1/security",
-    "/api/v1/security/hotwan",
-    "/api/v1/security/hivefury",
-    "/api/v1/threat"
-  ],
-  "manifest_md5": "a8643f5a35c358f7e33f8f13f539d850",
-  "architecture_mapping_md5": "2a17d1fc2ec30ff18b1134f9cce25046",
-  "agentics_blueprint_md5": "6abb119b5ac76654ffac51f3ec6fd28f",
-  "live_agent_py_patched": false,
-  "vendor_network": "disabled",
-  "ablock": "127.0.0.1:8132",
-  "webb_approval_ref": "WEBB-CEO-HOTWAN-HIVEFURY-ABLOCK-LIVE-20261226",
-  "attribution": "POWERED BY ECXI \u00b7 MANAGED BY ENERGY CAPITAL LLC",
-  "docs_landed_at": "2026-12-26T16:59:24Z"
+  "verdict": "ECXI_SEC_ADAPTORS_EXEC_LIVE",
+  "landed_at": "2026-12-26T17:08:12Z",
+  "finalized_at": "2026-12-26T17:08:44Z",
+  "execution_permitted_default": true,
+  "vendor_network": "enabled",
+  "external_send": false,
+  "vendor_transport_bound": false,
+  "auto_execute_critical": false,
+  "agent_file": "/opt/data/PRODUCTIZATION-ECX-SECURITY-ADAPTORS-20261226/ecx_agent/agent.py",
+  "staging": "LIVE",
+  "brand_architecture": "ECXI IaaS v0.4",
+  "claims_gate": "PRES_COUNTERSIGNED_UNGATED_INTERNAL_LIVE",
+  "agentics": "LIVE",
+  "watermark": "CEO_CISO_PRES_EXEC_LIVE",
+  "hh_pid": 337608,
+  "oe_pid": 337612
 }
