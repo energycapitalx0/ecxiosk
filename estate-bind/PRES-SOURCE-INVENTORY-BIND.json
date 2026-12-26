@@ -1,0 +1,18 @@
+{
+  "object": "PRES-SOURCE-INVENTORY-BIND",
+  "bind": "PRES-SOURCE-INVENTORY",
+  "docs_path": "estate/ecxi-pres-source-inventory-20261226",
+  "floor": "/opt/data/PRODUCTIZATION-ECXI-PRES-SOURCE-INVENTORY-20261226",
+  "verdict": "ECXI_PRES_SOURCE_INVENTORY_OF_RECORD",
+  "source_count": 22,
+  "total_pages": 856,
+  "fetch_policy": "inventory_only_no_drive_download",
+  "claims": "parsed_source_claims_unverified",
+  "staging": "LIVE",
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "brand_of_record": "ECXI",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "productize-wave-docs-estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1"
+}

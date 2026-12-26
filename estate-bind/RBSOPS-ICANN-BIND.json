@@ -1,0 +1,17 @@
+{
+  "object": "RBSOPS-ICANN-BIND",
+  "bind": "RBSOPS-ICANN",
+  "config": "ECXI-us",
+  "brand": "ECXI Enterprise",
+  "doctrine": "HOLD — no figure without artifact",
+  "on_chain": "STAGED_NOT_DEPLOYED",
+  "real_world_icann_iana_integration": false,
+  "verdict": "RBSOPS_ICANN_OF_RECORD_HOLD",
+  "staging": "LIVE",
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "brand_of_record": "ECXI",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "productize-wave-docs-estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1"
+}

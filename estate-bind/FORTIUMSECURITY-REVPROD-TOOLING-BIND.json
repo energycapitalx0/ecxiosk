@@ -1,0 +1,13 @@
+{
+  "bind": "FORTIUMSECURITY-REVPROD-TOOLING",
+  "root": "/opt/data/1129-FORTIUMSECURITY",
+  "floor": "/opt/data/PRODUCTIZATION-FORTIUMSECURITY-REVPROD-TOOLING-20261226",
+  "verdict": "FORTIUMSECURITY_REVPROD_TOOLING_WIRED",
+  "ts_utc": "2026-12-26T15:23:05Z",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

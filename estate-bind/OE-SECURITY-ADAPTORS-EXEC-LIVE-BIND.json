@@ -1,0 +1,32 @@
+{
+  "object": "OE-SECURITY-ADAPTORS-EXEC-LIVE-BIND",
+  "bind": "OE-SECURITY-ADAPTORS-EXEC-LIVE",
+  "docs_path": "estate/ecxi-sec-adaptors-exec-live-20261226",
+  "floor": "/opt/data/PRODUCTIZATION-ECXI-SEC-ADAPTORS-EXEC-LIVE-20261226",
+  "agent_file": "/opt/data/PRODUCTIZATION-ECX-SECURITY-ADAPTORS-20261226/ecx_agent/agent.py",
+  "services": {
+    "8130": "hotwan-hivefury",
+    "8711": "oe-dashboard"
+  },
+  "execution_permitted_default": true,
+  "vendor_network": "enabled",
+  "auto_execute_critical": false,
+  "vendor_transport_bound": false,
+  "staging": "LIVE",
+  "brand_architecture": "ECXI IaaS v0.4",
+  "claims_gate": "PRES_COUNTERSIGNED_UNGATED_INTERNAL_LIVE",
+  "verdict": "ECXI_SEC_ADAPTORS_EXEC_LIVE",
+  "rag": "72d1b5b5135867c1231841913b1a3f56",
+  "probes": {
+    "8130": true,
+    "8711": false
+  },
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "auth_ref": "CEO+CISO+PRES-2026-12-26T17:18:52Z",
+  "commerce": "HOLD",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "brand_of_record": "ECXI",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "productize-wave-docs-estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1"
+}

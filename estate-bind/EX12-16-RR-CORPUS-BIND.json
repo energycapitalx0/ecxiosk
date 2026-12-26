@@ -1,0 +1,12 @@
+{
+  "bind": "EX12-16-RR-CORPUS",
+  "verdict": "EX12_16_RR_CORPUS_OF_RECORD",
+  "rag": "ai.ecxi.rag.ex_rr",
+  "ts_utc": "2026-12-26T15:47:05Z",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "LIVE"
+}

@@ -1,0 +1,14 @@
+{
+  "bind": "ECXI-AI-REFRESH-REHOME",
+  "home": "/opt/data/cipherbit-ai-refresh-rehome",
+  "verdict": "ECXI_AI_REFRESH_REHOME_OF_RECORD",
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "brand_of_record": "ECXI",
+  "product_residual_name": "Cipherbit powered by ECXI",
+  "note": "Brand of record ECXI; residual product naming Cipherbit powered by ECXI. Host cipherbit.ai/.co preserved.",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "LIVE"
+}

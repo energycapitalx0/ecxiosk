@@ -1,0 +1,28 @@
+{
+  "object": "CEO-HOTWAN-HIVEFURY-ABLOCK-LIVE-BIND",
+  "docs_path": "estate/ceo-hotwan-hivefury-ablock-live-20261226",
+  "verdict": "CEO_CISO_PRES_EXEC_LIVE",
+  "services": {
+    "8130": "hotwan-hivefury",
+    "8132": "ablock"
+  },
+  "mailbox": "webb@ecxi.ch",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "staging": "LIVE",
+  "execution_permitted_default": true,
+  "vendor_network": "enabled",
+  "auto_execute_critical": false,
+  "vendor_transport_bound": false,
+  "probes": {
+    "8130": true,
+    "8132": true,
+    "watermark": "CEO_CISO_PRES_EXEC_LIVE"
+  },
+  "agent_file": "/opt/data/PRODUCTIZATION-ECX-SECURITY-ADAPTORS-20261226/ecx_agent/agent.py",
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "auth_ref": "CEO+CISO+PRES-2026-12-26T17:18:52Z",
+  "brand_of_record": "ECXI",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1"
+}

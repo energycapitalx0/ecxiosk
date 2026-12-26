@@ -1,0 +1,12 @@
+{
+  "bind": "ECXICISO-SPAWN-REPAIR",
+  "spawn_sha16": "a4c85974a52fec20",
+  "verdict": "ECXICISO_SPAWN_REPAIRED_DRY_RUN_OK_SERVER_NOT_STARTED",
+  "ts_utc": "2026-12-26T15:18:37Z",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

@@ -1,0 +1,16 @@
+{
+  "bind": "THIRE-CYBERAI-LAB-ADAPTERS",
+  "floor": "/opt/data/PRODUCTIZATION-THIRE-CYBERAI-LAB-ADAPTERS-20261226",
+  "docs_rel": "estate/thire-cyberai-lab-adapters-20261226",
+  "digest16": "883ce7e41fc053fc",
+  "tests_ran": 13,
+  "ts_utc": "2026-12-26T14:43:17Z",
+  "cue": "CUE-15",
+  "deployment_claim": false,
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

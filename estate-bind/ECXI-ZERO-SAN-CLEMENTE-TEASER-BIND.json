@@ -1,0 +1,14 @@
+{
+  "bind": "ECXI-ZERO-SAN-CLEMENTE-TEASER",
+  "floor": "/opt/data/PRODUCTIZATION-ECXI-ZERO-SAN-CLEMENTE-TEASER-20261226",
+  "docs_rel": "estate/ecxi-zero-san-clemente-teaser-20261226",
+  "html_sha16": "e93118e5419d800a",
+  "ts_utc": "2026-12-26T14:40:42Z",
+  "commerce_posture": "HOLD_DRAFT_COMMERCE",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

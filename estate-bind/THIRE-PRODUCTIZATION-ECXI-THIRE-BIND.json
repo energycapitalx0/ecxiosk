@@ -1,0 +1,17 @@
+{
+  "object": "THIRE-PRODUCTIZATION-ECXI-THIRE-BIND",
+  "path": "PRODUCTIZATION-ECXI-THIRE",
+  "url": "https://github.com/energycapitalx0/thire/tree/main/PRODUCTIZATION-ECXI-THIRE",
+  "n_waves": 35,
+  "n_receipts": 35,
+  "latest_wave": "WAVE-0035.json",
+  "latest_receipt": "RECEIPT-THIRE-LONGITUDINAL-WAVE-0035.json",
+  "active_of_loops": true,
+  "head_at_wire": "1f1d5731ce6382dc02bb564f87191349df2f248e",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

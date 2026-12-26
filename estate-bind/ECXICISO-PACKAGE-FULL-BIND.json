@@ -1,0 +1,21 @@
+{
+  "bind": "ECXICISO-PACKAGE-FULL",
+  "floor": "/opt/data/PRODUCTIZATION-ECXICISO-PACKAGE-FULL-20261226",
+  "pkg": "/opt/data/1129-FORTIUMSECURITY/ciso-seat/ecxiciso",
+  "digests": {
+    "roster_sha16": "49742126c4451eb1",
+    "skills_json_sha16": "4b3026f64ea7fa41",
+    "skills_md_sha16": "5ca6da4930db6709",
+    "readme_sha16": "bbd35b510405d4b1",
+    "fortium_sha16": "6ffb41d07a52e707"
+  },
+  "spawn_default": "dry-run",
+  "claims": true,
+  "ts_utc": "2026-12-26T15:14:58Z",
+  "brand_of_record": "ECXI",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "staging": "OF_RECORD"
+}

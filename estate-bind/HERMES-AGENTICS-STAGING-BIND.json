@@ -1,0 +1,17 @@
+{
+  "object": "HERMES-AGENTICS-LIVE-BIND",
+  "docs_path": "estate/hermes-agentics-staging-20261226",
+  "verdict": "HERMES_AGENTICS_LIVE_OF_RECORD",
+  "deployment_claim": false,
+  "module_sha256": "b47c0a9ab5d71835356622675d31b089be284109309c02f497216cc277a34214",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC",
+  "staging": "LIVE",
+  "ciso_live": true,
+  "pres_countersigned": true,
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "brand_of_record": "ECXI",
+  "note": "CISO set blueprint LIVE 2026-12-26; STAGING→LIVE. Not a claim of production Hermes service unit install.",
+  "productized_at": "2026-12-26T17:18:52Z",
+  "source": "docs/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1"
+}

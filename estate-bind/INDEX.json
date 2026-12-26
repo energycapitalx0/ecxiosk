@@ -1,0 +1,410 @@
+{
+  "object": "ECXI-DOCS-ESTATE-BIND-PRODUCTIZE",
+  "ts_utc": "2026-12-26T17:18:52Z",
+  "source_url": "https://github.com/energycapitalx0/docs/tree/main/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "brand_of_record": "ECXI",
+  "bind_count": 39,
+  "source_count": 30,
+  "new_binds": [
+    "ECX01-VTE-AIDC-BIND.json",
+    "ECXI-IAAS-V04-ARCHITECTURE-BIND.json",
+    "ECXI-MASTER-BOOT-BIND.json",
+    "OE-SECURITY-ADAPTORS-EXEC-LIVE-BIND.json",
+    "PRES-EXECUTIVE-COMMAND-BIND.json",
+    "PRES-SOURCE-INVENTORY-BIND.json",
+    "RBSOPS-ICANN-BIND.json",
+    "SKILLS-ARCHITECTURE-CLAIMS-GATE-LIVE-BIND.json"
+  ],
+  "live_refreshed": [
+    "CEO-HOTWAN-HIVEFURY-ABLOCK-LIVE-BIND.json",
+    "CIPHERBIT-AI-REFRESH-REHOME-BIND.json",
+    "CISO-SEC-REVIEW-LIVE-PRODUCTIZE-BIND.json",
+    "ECXII-RAG-INGEST-LIVE-BIND.json",
+    "HERMES-AGENTICS-STAGING-BIND.json"
+  ],
+  "binds": [
+    {
+      "file": "AXENODE-NODE-SWISS-BIND.json",
+      "kind": "json",
+      "md5": "09e7ef475a4146d798c91c4db1088c04",
+      "bind": "AXENODE-NODE-SWISS",
+      "verdict": "AXENODE_NODE_SWISS_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "CEO-HOTWAN-HIVEFURY-ABLOCK-LIVE-BIND.json",
+      "kind": "json",
+      "md5": "bca018db2a4d935f252532a26a730d83",
+      "bind": "CEO-HOTWAN-HIVEFURY-ABLOCK-LIVE-BIND",
+      "verdict": "CEO_CISO_PRES_EXEC_LIVE",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "CIPHERBIT-AI-REFRESH-REHOME-BIND.json",
+      "kind": "json",
+      "md5": "e06ed43d1d82d828a82e6e16f1c29801",
+      "bind": "ECXI-AI-REFRESH-REHOME",
+      "verdict": "ECXI_AI_REFRESH_REHOME_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "CISO-SEC-REVIEW-LIVE-PRODUCTIZE-BIND.json",
+      "kind": "json",
+      "md5": "7e52fd7fde03589a46137d9d779ff7c6",
+      "bind": "CISO-SEC-REVIEW-LIVE-PRODUCTIZE-BIND",
+      "verdict": "APPROVED_LIVE_PRODUCTIZATION_EXEC",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "CORE-OE-STACKS.json",
+      "kind": "json",
+      "md5": "3d7960dc5589f025bd157849358e0fa5",
+      "bind": "THIRE-KLOUD-DOCS-PENTEST-CORE-OE-STACKS",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "E2TRUST-BCR-WAVE1-BIND.json",
+      "kind": "json",
+      "md5": "13b32cf09b6d993b42a63b7fc5c98630",
+      "bind": "E2TRUST-BCR-WAVE1-BIND",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECX01-VTE-AIDC-BIND.json",
+      "kind": "json",
+      "md5": "32df9688320451defd6672ece790eed2",
+      "bind": "ECX01-VTE-AIDC",
+      "verdict": "ECX01_VTE_AIDC_OF_RECORD_DRAFT",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXI-BRAND-CONFORMITY-BIND.json",
+      "kind": "json",
+      "md5": "f756e21b1d9f7008d952ff4882bf6446",
+      "bind": "ECXI-BRAND-CONFORMITY",
+      "verdict": "ECXI_BRAND_CONFORMITY_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXI-IAAS-V04-ARCHITECTURE-BIND.json",
+      "kind": "json",
+      "md5": "7f48683243868cefde2db1971481fcf5",
+      "bind": "ECXI-IAAS-V0.4",
+      "verdict": "ECXI_IAAS_V04_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXI-MASTER-BOOT-BIND.json",
+      "kind": "json",
+      "md5": "288352f7dded52900aacdcda884d4327",
+      "bind": "ECXI-MASTER-BOOT",
+      "verdict": "ECXI_MASTER_BOOT_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXI-WEBMASTER-ACTIVEAI-THEME-BIND.json",
+      "kind": "json",
+      "md5": "3fcc508134d015c739e72025e2f30707",
+      "bind": "ECXI-WEBMASTER-ACTIVEAI-THEME",
+      "verdict": "ECXI_WEBMASTER_ACTIVEAI_THEME_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXI-ZERO-SAN-CLEMENTE-TEASER-BIND.json",
+      "kind": "json",
+      "md5": "1c0bf707cc8f96362ec6549d0fb67694",
+      "bind": "ECXI-ZERO-SAN-CLEMENTE-TEASER",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXIBOT-CORE-OE-BIND.json",
+      "kind": "json",
+      "md5": "3bdcadd68f3308b8e3c4bb4230bb3c89",
+      "bind": "ECXIBOT-THIRE-KLOUD-DOCS-PENTEST-CORE-OE-BIND",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXICISO-ORG-MODEL-BIND.json",
+      "kind": "json",
+      "md5": "29b5b0fb1a85ff1be69014e7dad6704f",
+      "bind": "ECXICISO-ORG-MODEL",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXICISO-PACKAGE-FULL-BIND.json",
+      "kind": "json",
+      "md5": "49546d092a19b5fbb7a484f2c7bf03f9",
+      "bind": "ECXICISO-PACKAGE-FULL",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXICISO-ROSTER-PROPOSAL-TANDEM-BIND.json",
+      "kind": "json",
+      "md5": "68e6eea30f35bc65c42ee26007674707",
+      "bind": "ECXICISO-ROSTER-PROPOSAL-TANDEM",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXICISO-ROSTER-SPAWN-MANIFEST-BIND.json",
+      "kind": "json",
+      "md5": "ecbe33cdff8d5c7eff98e0ec835d314b",
+      "bind": "ECXICISO-ROSTER-SPAWN-MANIFEST",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXICISO-SPAWN-REPAIR-BIND.json",
+      "kind": "json",
+      "md5": "07e1221006a75b63ee19f3877b6fedd3",
+      "bind": "ECXICISO-SPAWN-REPAIR",
+      "verdict": "ECXICISO_SPAWN_REPAIRED_DRY_RUN_OK_SERVER_NOT_STARTED",
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXII-RAG-DEPLOY-PS1-BIND.json",
+      "kind": "json",
+      "md5": "c0bcb9f0fae17957fe956192e1c47e0d",
+      "bind": "ECXII-RAG-DEPLOY-PS1",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXII-RAG-INGEST-LIVE-BIND.json",
+      "kind": "json",
+      "md5": "2f15bce5dd0d2838b78c6b1aa97b811f",
+      "bind": "ECXII-RAG-INGEST-LIVE",
+      "verdict": null,
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "ECXIOSX-CORE-OE-THIRE-KLOUD-DOCS-PENTEST-BIND-20261225.md",
+      "kind": "md",
+      "md5": "da5b9e655f26bde8a7cedb400cdd9864"
+    },
+    {
+      "file": "ECXIZERO-TOWER-SITE-CANON-ROLL-BIND.json",
+      "kind": "json",
+      "md5": "39ea860f10e5cdc94a025f3c30cb2c12",
+      "bind": "ECXIZERO-TOWER-SITE-CANON-ROLL",
+      "verdict": "PASS_WITH_DELTAS",
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "EX12-16-RR-CORPUS-BIND.json",
+      "kind": "json",
+      "md5": "42b459c76f97962e4663e5c66fd17492",
+      "bind": "EX12-16-RR-CORPUS",
+      "verdict": "EX12_16_RR_CORPUS_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "EX17-HOTWAN-GOVERNESS-PIHOST-BIND.json",
+      "kind": "json",
+      "md5": "73e1c303d8f87cc126e605aa79c3d890",
+      "bind": "EX17-HOTWAN-GOVERNESS-PIHOST-20261226",
+      "verdict": "EX17_HOTWAN_GOVERNESS_PIHOST_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "EX20-ECXICOO-VTE-BUNDLE-BIND.json",
+      "kind": "json",
+      "md5": "39ac3ea468dfee1b615335bf74a103a8",
+      "bind": "EX20-ECXICOO-VTE-BUNDLE",
+      "verdict": "EX20_ECXICOO_VTE_BUNDLE_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "FORTIUMSECURITY-REVPROD-TOOLING-BIND.json",
+      "kind": "json",
+      "md5": "3e629571740dd20c602d6e100ffe261b",
+      "bind": "FORTIUMSECURITY-REVPROD-TOOLING",
+      "verdict": "FORTIUMSECURITY_REVPROD_TOOLING_WIRED",
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "GOLDBURNE-AI-ECXI-G-BIND.json",
+      "kind": "json",
+      "md5": "d96c713cc7dc21e32233a1e64d2db5c0",
+      "bind": "GOLDBURNE-AI-ECXI-G",
+      "verdict": "GOLDBURNE_AI_ECXI_G_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "GOVERNANCE-CHESS-CONSTELLATION-BIND.json",
+      "kind": "json",
+      "md5": "b73a73704840006b6627da3c0eaab3e4",
+      "bind": "GOVERNANCE-CHESS-CONSTELLATION-BIND",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "HERMES-AGENTICS-STAGING-BIND.json",
+      "kind": "json",
+      "md5": "14b177ce62930b60b2e523b3e67ba6b2",
+      "bind": "HERMES-AGENTICS-LIVE-BIND",
+      "verdict": "HERMES_AGENTICS_LIVE_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "OE-SECURITY-ADAPTORS-EXEC-LIVE-BIND.json",
+      "kind": "json",
+      "md5": "2b9f627ef50f4baf5a1bd85e248ed76d",
+      "bind": "OE-SECURITY-ADAPTORS-EXEC-LIVE",
+      "verdict": "ECXI_SEC_ADAPTORS_EXEC_LIVE",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "PRES-DOMAIN-OBJECTS-BIND.json",
+      "kind": "json",
+      "md5": "0e220936deabd94f63eb0ba1d557d3d1",
+      "bind": "PRES-DOMAIN-OBJECTS-BIND",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "PRES-EXECUTIVE-COMMAND-BIND.json",
+      "kind": "json",
+      "md5": "58a91affac08ccbed2c8df7f9b25c2d8",
+      "bind": "PRES-EXECUTIVE-COMMAND",
+      "verdict": "ECXI_PRES_EXECUTIVE_COMMAND_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "PRES-SOURCE-INVENTORY-BIND.json",
+      "kind": "json",
+      "md5": "f5924b1e2b5ac377e06326e9040ef88d",
+      "bind": "PRES-SOURCE-INVENTORY",
+      "verdict": "ECXI_PRES_SOURCE_INVENTORY_OF_RECORD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "RBSOPS-ICANN-BIND.json",
+      "kind": "json",
+      "md5": "2ae12404114030a0e84b17e90b834560",
+      "bind": "RBSOPS-ICANN",
+      "verdict": "RBSOPS_ICANN_OF_RECORD_HOLD",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "SKILLS-ARCHITECTURE-CLAIMS-GATE-LIVE-BIND.json",
+      "kind": "json",
+      "md5": "4bfd24dd18c9384d0ae018d06c77ed92",
+      "bind": "SKILLS-ARCHITECTURE-CLAIMS-GATE-LIVE",
+      "verdict": "CLAIMS_GATE_UNGATED_INTERNAL_LIVE",
+      "staging": "LIVE",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "THIRE-CYBERAI-LAB-ADAPTERS-BIND.json",
+      "kind": "json",
+      "md5": "6997b88683f0e20758106691a4f95204",
+      "bind": "THIRE-CYBERAI-LAB-ADAPTERS",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "THIRE-PRODUCTIZATION-ECXI-THIRE-BIND.json",
+      "kind": "json",
+      "md5": "be2db3b376fe2ec3989144218e4b6fbc",
+      "bind": "THIRE-PRODUCTIZATION-ECXI-THIRE-BIND",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "UPSTREAM-PENTEST-TREES-WIRE.json",
+      "kind": "json",
+      "md5": "3b5e8a7fe48170637111893b28689f56",
+      "bind": "UPSTREAM-PENTEST-TREES-WIRE",
+      "verdict": null,
+      "staging": "OF_RECORD",
+      "brand_of_record": "ECXI"
+    },
+    {
+      "file": "HERMES-AGENTICS-LIVE-BIND.json",
+      "kind": "json",
+      "alias_of": "HERMES-AGENTICS-STAGING-BIND.json",
+      "staging": "LIVE"
+    }
+  ],
+  "probes": {
+    "hotwan_8130": {
+      "ok": true,
+      "error": null
+    },
+    "ablock_8132": {
+      "ok": true,
+      "error": null
+    },
+    "oe_8711": {
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    "oe_security": {
+      "ok": true,
+      "error": null
+    }
+  },
+  "floor_existence": {
+    "/opt/data/axenode-node-swiss": true,
+    "/opt/data/cipherbit-ai-refresh-rehome": true,
+    "/opt/data/PRODUCTIZATION-ECXI-E2TRUST-BCR-WAVE1-20261226": true,
+    "/opt/data/ecxi-brand-conformity": true,
+    "/opt/data/ecxi-theme": true,
+    "/opt/data/PRODUCTIZATION-ECXI-ZERO-SAN-CLEMENTE-TEASER-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXICISO-ORG-MODEL-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXICISO-PACKAGE-FULL-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXICISO-ROSTER-PROPOSAL-TANDEM-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXICISO-ROSTER-SPAWN-MANIFEST-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXII-RAG-DEPLOY-PS1-20261226": true,
+    "/opt/data/PRODUCTIZATION-ECXII-RAG-INGEST-LIVE-20261226": true,
+    "/opt/data/PRODUCTIZATION-FORTIUMSECURITY-REVPROD-TOOLING-20261226": true,
+    "/opt/data/1129-FORTIUMSECURITY": true,
+    "/opt/data/goldburne-ai-ecxi-g": true,
+    "/opt/data/PRODUCTIZATION-THIRE-CYBERAI-LAB-ADAPTERS-20261226": true
+  },
+  "verdict": "ECXI_DOCS_ESTATE_BIND_PRODUCTIZED",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC"
+}

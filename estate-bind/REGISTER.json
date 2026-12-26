@@ -1,0 +1,20 @@
+{
+  "verdict": "ECXI_DOCS_ESTATE_BIND_PRODUCTIZED",
+  "landed_at": "2026-12-26T17:18:52Z",
+  "source": "https://github.com/energycapitalx0/docs/tree/main/estate-bind",
+  "docs_head": "620e1f7e864f07f484ee698bd6e3f850786c70f1",
+  "bind_count": 39,
+  "new_bind_count": 8,
+  "live_refresh_count": 5,
+  "brand_of_record": "ECXI",
+  "architecture_of_record": "ECXI IaaS v0.4",
+  "staging": "LIVE",
+  "probes_ok": {
+    "hotwan_8130": true,
+    "ablock_8132": true,
+    "oe_8711": false,
+    "oe_security": true
+  },
+  "auth_ref": "productize-docs-estate-bind-2026-12-26T17:18:52Z",
+  "attribution": "POWERED BY ECXI · MANAGED BY ENERGY CAPITAL LLC"
+}
